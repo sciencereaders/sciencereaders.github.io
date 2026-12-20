@@ -6,4 +6,4 @@ Science Readers builds visual learning tools for learners with no tutor to show 
 
 The home page and the Math Reader page are static pages with no scripts, no trackers and self-hosted fonts. `math/number/` and `math/algebra/` hold the minified public builds of the two demos (no source code); their source is private.
 
-© 2026 Wasema Farzana. All rights reserved. See [LICENSE](LICENSE). The Jost typeface is used under the SIL Open Font License 1.1 ([fonts/OFL.txt](fonts/OFL.txt)).
+© 2026 Wasema Farzana. All rights reserved. See [LICENSE](LICENSE). The Jost typeface is used under the SIL Open Font License 1.1 ([fonts/OFL.txt](fonts/OFL.txt)). The Readers use Atkinson Hyperlegible Next and subsets of Noto Sans and Noto Sans Math, also under the SIL Open Font License 1.1 ([fonts/OFL-AtkinsonHyperlegibleNext.txt](fonts/OFL-AtkinsonHyperlegibleNext.txt), [fonts/OFL-Noto.txt](fonts/OFL-Noto.txt)).
