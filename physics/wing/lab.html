@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" class="easy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="author" content="Wasema Farzana">
+<meta name="copyright" content="Copyright (c) 2026 Wasema Farzana. All rights reserved.">
+<link rel="icon" type="image/svg+xml" href="../assets/seal-icon-D_FJQ2nH.svg">
+<title>Break-It Lab · Physics Reader</title>
+  <script type="module" crossorigin src="../assets/lab--9AUIZp0.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/easy-Baq97Mfl.js">
+  <link rel="modulepreload" crossorigin href="../assets/common-Ck42GBMx.js">
+  <link rel="stylesheet" crossorigin href="../assets/easy-DTT6G2rI.css">
+  <link rel="stylesheet" crossorigin href="../assets/common-BlLUUhpE.css">
+  <link rel="stylesheet" crossorigin href="../assets/lab-D1T--0UY.css">
+</head>
+<body>
+<header class="bar"><div class="bar-in">
+  <h1>Break-It Lab <small>One force, six effects: cut a connection and see what is left</small></h1>
+  <div class="row scroller" id="prefs"></div>
+</div></header>
+<main class="wrap">
+  <nav class="modes" aria-label="Parts of the lab">
+    <button class="btn" data-mode="connect" aria-pressed="true" type="button">1. Connect and break</button>
+    <button class="btn" data-mode="journey" aria-pressed="false" type="button">2. How we get there</button>
+    <button class="btn" data-mode="demos" aria-pressed="false" type="button">3. Predict first</button>
+  </nav>
+  <section id="connect" aria-label="Connect and break">
+    <p class="hero"><strong>Force is the cause.</strong> Join it with mass and things speed up; with time, they gain momentum; with distance, energy is transferred; with area, there is pressure; with distance from a pivot, a moment; with extension, you learn how stiff a spring is.</p>
+    <div class="card source">
+      <p><strong>Force (F)</strong><br><span id="status" role="status"></span></p>
+      <div><label class="slabel" for="force"><span>Size of the force</span><output id="force-out"></output></label><input type="range" id="force" min="0" max="100" step="5" value="20"></div>
+      <button class="btn rose" id="cut" type="button" aria-pressed="false">Cut the force</button>
+    </div>
+    <div class="grid" id="cables"></div>
+  </section>
+  <section id="journey" class="card hidden" aria-label="How we get there">
+    <div class="row scroller" id="routes"></div>
+    <ol id="steps"></ol>
+    <button class="btn main" id="next" type="button"></button>
+    <p id="tip" role="status"></p>
+    <p class="note" id="assume" style="margin-top:8px"></p>
+  </section>
+  <section id="demos" class="grid hidden" aria-label="Predict first"></section>
+</main>
+</body>
+</html>
