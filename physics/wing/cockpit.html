@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" class="easy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="author" content="Wasema Farzana">
+<meta name="copyright" content="Copyright (c) 2026 Wasema Farzana. All rights reserved.">
+<link rel="icon" type="image/svg+xml" href="../assets/seal-icon-D_FJQ2nH.svg">
+<title>Concept Cockpit · Physics Reader</title>
+  <script type="module" crossorigin src="../assets/cockpit-CHJ6L7wl.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/easy-Baq97Mfl.js">
+  <link rel="modulepreload" crossorigin href="../assets/common-Ck42GBMx.js">
+  <link rel="modulepreload" crossorigin href="../assets/stage-Bmg8aJRf.js">
+  <link rel="modulepreload" crossorigin href="../assets/spread-C0f3LwMR.js">
+  <link rel="stylesheet" crossorigin href="../assets/easy-DTT6G2rI.css">
+  <link rel="stylesheet" crossorigin href="../assets/common-BlLUUhpE.css">
+  <link rel="stylesheet" crossorigin href="../assets/cockpit-ujvfIv5M.css">
+</head>
+<body>
+<header class="bar"><div class="bar-in">
+  <h1>Concept Cockpit <small>30 topics: see it, change it, break it, answer it</small></h1>
+  <nav class="pick" aria-label="Choose a topic">
+    <label for="unit">Unit</label><select id="unit"></select>
+    <label for="topic" id="topicLabel">Topic</label><select id="topic"></select>
+  </nav>
+  <span class="pill" id="count"></span>
+  <div class="row scroller" id="prefs"></div>
+</div></header>
+<main class="wrap">
+  <div class="cockpit">
+    <div class="col">
+      <section class="card" aria-labelledby="title">
+        <div class="head"><h2 id="title" tabindex="-1"></h2><span class="badge" id="badge"></span></div>
+        <div class="stage" id="stage" role="img" aria-labelledby="title" aria-describedby="say">
+          <svg class="leads" id="leads" aria-hidden="true"></svg>
+          <div class="labels" id="labels" aria-hidden="true"></div>
+          <p class="warn hidden" id="no3d">This device could not start the 3D view. The sliders, graph, formulas and questions below all still work.</p>
+        </div>
+        <p class="say" id="say" role="status"></p>
+        <div class="sliders" id="sliders"></div>
+        <div class="row controls">
+          <button class="btn main" id="play" type="button">Pause</button>
+          <button class="btn" id="reset" type="button">Reset</button>
+          <button class="btn rose" id="break" type="button" aria-pressed="false"></button>
+          <button class="btn" id="left" type="button" aria-label="Turn left">←</button>
+          <button class="btn" id="right" type="button" aria-label="Turn right">→</button>
+          <button class="btn" id="tilt" type="button">Tilt</button>
+          <button class="btn" id="in" type="button" aria-label="Zoom in">+</button>
+          <button class="btn" id="out" type="button" aria-label="Zoom out">−</button>
+          <button class="btn" id="view" type="button">Recentre</button>
+        </div>
+        <p class="note" id="note" style="margin-top:6px"></p>
+      </section>
+      <section class="card" aria-label="Formula">
+        <div class="tiles">
+          <div class="tile one"><small id="f1l"></small><strong id="f1v"></strong></div>
+          <span class="op" id="op"></span>
+          <div class="tile two"><small id="f2l"></small><strong id="f2v"></strong></div>
+          <span class="op" id="eq"></span>
+          <div class="tile three"><small id="f3l"></small><strong id="f3v"></strong></div>
+        </div>
+        <ul class="rearr" id="rearr"></ul>
+      </section>
+    </div>
+    <div class="col">
+      <section class="card" aria-labelledby="graphTitle">
+        <div class="head"><h2 class="kicker" id="graphTitle"></h2><span class="badge" id="metric"></span></div>
+        <svg class="graph" id="graph" role="img" aria-labelledby="graphTitle" aria-describedby="cap"></svg>
+        <p class="cap" id="cap"></p>
+      </section>
+      <section class="card" aria-labelledby="defTitle">
+        <h2 class="kicker" id="defTitle"></h2>
+        <p class="note" id="where"></p>
+        <button class="btn" id="recall" type="button" aria-pressed="false">Hide to test recall</button>
+        <p class="def" id="def"></p>
+        <p class="def hidden" id="defHidden">Say each definition aloud or write it down, then check.</p>
+        <p class="trap" id="trap"></p>
+        <div id="quiz"></div>
+        <button class="btn main next" id="next" type="button"></button>
+      </section>
+    </div>
+  </div>
+</main>
+</body>
+</html>

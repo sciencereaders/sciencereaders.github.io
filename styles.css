@@ -74,7 +74,9 @@ figcaption { margin-top: 10px; color: var(--soft); font-size: .95rem; }
 .rows .actions { margin-top: 18px; }
 .wing-title { margin: 30px 0 0; font-size: 1.15rem; font-weight: 600; color: var(--ink); }
 .wing-title .card-k { margin-right: 10px; }
-.wing-next { margin-top: 22px; }
+.wing-second { margin-top: 48px; }
+.rows-one { margin-top: 22px; }
+.wing-next { margin-top: 44px; }
 
 .foot { border-top: 1px solid var(--line); padding: 34px 0 48px; color: var(--soft); font-size: .92rem; }
 .foot-seal { display: block; width: 112px; height: 112px; margin: 0 0 18px; }

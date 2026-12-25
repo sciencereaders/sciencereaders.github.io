@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" class="easy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="author" content="Wasema Farzana">
+<meta name="copyright" content="Copyright (c) 2026 Wasema Farzana. All rights reserved.">
+<link rel="icon" type="image/svg+xml" href="../assets/seal-icon-D_FJQ2nH.svg">
+<title>Concept Atlas · Physics Reader</title>
+  <script type="module" crossorigin src="../assets/atlas-CWFbK2BT.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/easy-Baq97Mfl.js">
+  <link rel="modulepreload" crossorigin href="../assets/common-Ck42GBMx.js">
+  <link rel="modulepreload" crossorigin href="../assets/stage-Bmg8aJRf.js">
+  <link rel="modulepreload" crossorigin href="../assets/spread-C0f3LwMR.js">
+  <link rel="stylesheet" crossorigin href="../assets/easy-DTT6G2rI.css">
+  <link rel="stylesheet" crossorigin href="../assets/common-BlLUUhpE.css">
+  <link rel="stylesheet" crossorigin href="../assets/atlas-CeZWhjYY.css">
+</head>
+<body>
+<header class="bar"><div class="bar-in">
+  <h1>Concept Atlas <small>Six chapters as maps: how each idea leads to the next</small></h1>
+  <nav class="pick" aria-label="Choose a map">
+    <label for="unit">Unit</label><select id="unit"></select>
+  </nav>
+  <div class="row scroller" id="prefs"></div>
+</div></header>
+<main class="wrap">
+  <div class="atlas">
+    <div class="col">
+      <section class="card" aria-label="Map">
+        <div class="stage" id="stage">
+          <svg class="leads" id="leads" aria-hidden="true"></svg>
+          <div class="labels" id="labels"></div>
+          <p class="warn hidden" id="no3d">This device could not start the 3D map. The sub-topics, links and path finder all still work.</p>
+        </div>
+        <div class="row controls">
+          <button class="btn main" id="play" type="button">Pause</button>
+          <button class="btn" id="left" type="button" aria-label="Turn left">←</button>
+          <button class="btn" id="right" type="button" aria-label="Turn right">→</button>
+          <button class="btn" id="tilt" type="button">Tilt</button>
+          <button class="btn" id="in" type="button" aria-label="Zoom in">+</button>
+          <button class="btn" id="out" type="button" aria-label="Zoom out">−</button>
+          <button class="btn" id="near" type="button" aria-pressed="false">Close up</button>
+        </div>
+        <p class="note" style="margin-top:6px">Drag to turn. Choose a sphere or its label. The links are ideas; their lengths mean nothing.</p>
+      </section>
+      <section class="card" aria-labelledby="finder">
+        <h2 class="kicker" id="finder">Find the path</h2>
+        <div class="finder"><label>From <select id="from"></select></label><label>To <select id="to"></select></label></div>
+        <div class="row" style="margin-top:10px"><button class="btn main" id="find" type="button">Show the path</button><button class="btn" id="clear" type="button">Clear</button></div>
+        <div id="path" role="status"></div>
+      </section>
+    </div>
+    <section class="card" id="panel" aria-labelledby="name">
+      <p class="kicker" id="code"></p><h2 id="name" tabindex="-1"></h2>
+      <div id="words"></div>
+      <button class="btn main" id="open" type="button">See it move in the cockpit</button>
+      <h3>Linked to</h3><div id="jumps"></div>
+      <div id="quiz"></div>
+    </section>
+  </div>
+</main>
+</body>
+</html>
