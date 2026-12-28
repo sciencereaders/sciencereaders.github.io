@@ -1,5 +1,5 @@
 /*! Physics Reader (Science Readers). Copyright (c) 2026 Wasema Farzana. All rights reserved. Proprietary; see LICENSE. */
-import"./easy-Baq97Mfl.js";/*!
+import"./easy-BxTjifx0.js";/*!
  * Physics Reader (Science Readers)
  * Copyright (c) 2026 Wasema Farzana. All rights reserved.
  * Proprietary and confidential. No use, copying, modification or distribution

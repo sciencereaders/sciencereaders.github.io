@@ -1,0 +1,6 @@
+/*!
+ * Physics Reader (Science Readers)
+ * Copyright (c) 2026 Wasema Farzana. All rights reserved.
+ * Proprietary and confidential. No use, copying, modification or distribution
+ * without written permission. See LICENSE.
+ */html.easy{font-size:106.25%}html.easy body{font-size:1rem;letter-spacing:.03em;word-spacing:.08em;--lh: 1.75}html.easy svg text{letter-spacing:normal;word-spacing:normal}html.easy #root :is(p,li,dd,dt,td,figcaption,summary){line-height:1.75}html.easy #root .text-xs{font-size:.875rem}html.easy #root .text-\[11px\]{font-size:.8125rem}html.easy #root .text-\[15px\]{font-size:1.0625rem}@font-face{font-family:Readers Bangla;font-style:normal;font-weight:400 700;font-display:swap;src:url(./NotoSansBengali-Variable-9X8Pm2d2.woff2) format("woff2");unicode-range:U+0964,U+0980-09FF,U+200C-200D}:lang(bn){font-family:Atkinson Hyperlegible Next,Readers Bangla,Readers Symbols,"Readers Math Symbols",Noto Sans Bengali,sans-serif}html.easy body :lang(bn){letter-spacing:0}html{scroll-padding-bottom:4.5rem}
