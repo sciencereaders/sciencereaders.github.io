@@ -1,5 +1,5 @@
 /*! Physics Reader (Science Readers). Copyright (c) 2026 Wasema Farzana. All rights reserved. Proprietary; see LICENSE. */
-import{$ as Gn}from"./common-fJ9xFqIg.js";/**
+import{$ as Gn}from"./bar-DBwaj8VD.js";/**
  * @license
  * Copyright 2010-2021 Three.js Authors
  * SPDX-License-Identifier: MIT

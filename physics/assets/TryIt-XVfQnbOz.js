@@ -1,5 +1,5 @@
 /*! Physics Reader (Science Readers). Copyright (c) 2026 Wasema Farzana. All rights reserved. Proprietary; see LICENSE. */
-import{a as D,r as y,j as n,b as J,n as K}from"./index-BFMgYNn0.js";import{O_LEVEL as L}from"./olevel-p8UN9lhy.js";/*!
+import{a as D,r as y,j as n,b as J,f as K}from"./index-CVZk6_PR.js";import{O_LEVEL as L}from"./olevel-p8UN9lhy.js";/*!
  * Physics Reader (Science Readers)
  * Copyright (c) 2026 Wasema Farzana. All rights reserved.
  * Proprietary and confidential. No use, copying, modification or distribution

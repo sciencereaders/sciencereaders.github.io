@@ -1,5 +1,5 @@
 /*! Physics Reader (Science Readers). Copyright (c) 2026 Wasema Farzana. All rights reserved. Proprietary; see LICENSE. */
-import{c as T,j as e,r as L,R as ce,M as X,a as te,B as ye,A as le,b as q,m as me,C as be}from"./index-BFMgYNn0.js";import{M as I,m as B,T as ue,b as ge,n as z,t as pe}from"./TryIt-BEDolcH7.js";import"./easy-BxTjifx0.js";import"./spread-C0f3LwMR.js";import"./olevel-p8UN9lhy.js";/**
+import{c as T,j as e,r as L,R as ce,M as X,a as te,B as ye,A as le,b as q,m as me,C as be}from"./index-CVZk6_PR.js";import{M as I,m as B,T as ue,b as ge,n as z,t as pe}from"./TryIt-XVfQnbOz.js";import"./easy-kOd_F0pe.js";import"./spread-C0f3LwMR.js";import"./olevel-p8UN9lhy.js";/**
  * @license lucide-react v0.460.0 - ISC
  *
  * This source code is licensed under the ISC license.
